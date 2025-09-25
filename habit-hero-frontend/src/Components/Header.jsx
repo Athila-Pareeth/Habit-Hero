@@ -21,9 +21,6 @@ function Header() {
               <b>Habit Hero</b>
             </Link>
           </Navbar.Brand>
-
-           
-
         </Container>
       </Navbar>
   )
